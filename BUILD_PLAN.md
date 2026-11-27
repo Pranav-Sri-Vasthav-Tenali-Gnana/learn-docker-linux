@@ -12,7 +12,7 @@ Lessons must be DETAILED, not compact: about 8-11 steps each, 2-3 substantial pa
 Beware: lesson text is in single-quoted JS strings. Avoid raw apostrophes (use \u2019) and raw single quotes inside code snippets in text (code tabs use backtick template strings; escape backticks and ${ there).
 
 ## Status
-- [ ] m01-m04 Linux lessons (detailed)
+- [ ] m01-m04 Linux lessons (detailed) — m01 done
 - [ ] m05-m09 Docker lessons (detailed)
 - [ ] m10 capstones (detailed)
 - [ ] js/playground.js: simulated Linux terminal on a fake filesystem (pwd, ls -l, cd, cat, mkdir, touch, chmod, chown, ps, kill, grep) + Docker command simulator (run, ps, images, stop, rm, logs) on fake state
