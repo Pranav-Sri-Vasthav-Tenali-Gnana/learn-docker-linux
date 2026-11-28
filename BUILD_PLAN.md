@@ -17,6 +17,6 @@ Beware: lesson text is in single-quoted JS strings. Avoid raw apostrophes (use \
 - [x] m10 capstones (detailed)
 - [x] js/playground.js: simulated Linux terminal on a fake filesystem (pwd, ls -l, cd, cat, mkdir, touch, chmod, chown, ps, kill, grep) + Docker command simulator (run, ps, images, stop, rm, logs) on fake state
 - [x] js/lab.js: Dockerfile Lab: choose base image, instruction order, multi-stage, non-root user, .dockerignore, cache mounts → estimated image size, rebuild time, security score, warnings, generated Dockerfile
-- [x] README (live URL check: see below)
+- [x] README, live URL checked (2026-11-28: lesson, playground terminal + Docker simulator and Dockerfile Lab load with no console errors)
 
 Commit and push after each module (`git push` uses Git Credential Manager; the `gh` CLI login is expired).
