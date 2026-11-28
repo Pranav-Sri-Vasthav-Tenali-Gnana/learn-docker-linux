@@ -6,7 +6,8 @@ import { renderLab } from './lab.js';
 const $ = (s, r = document) => r.querySelector(s);
 const view = $('#view'), side = $('#side');
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-export const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/`(.+?)`/g, '<code>$1</code>').replace(/\*(.+?)\*/g, '<i>$1</i>');
+// Code spans are protected first so `*` inside them (cron, globs) is not read as italics.
+export const md = s => { const cs = []; return esc(s).replace(/`(.+?)`/g, (_, c) => `\u0000${cs.push(c) - 1}\u0000`).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>').replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${cs[i]}</code>`); };
 const plain = s => String(s ?? '').replace(/\*\*|`|\*/g, '');
 
 /* ---------- progress ---------- */
