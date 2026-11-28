@@ -14,7 +14,7 @@ Beware: lesson text is in single-quoted JS strings. Avoid raw apostrophes (use \
 ## Status
 - [x] m01-m04 Linux lessons (detailed)
 - [x] m05-m09 Docker lessons (detailed)
-- [ ] m10 capstones (detailed)
+- [x] m10 capstones (detailed)
 - [ ] js/playground.js: simulated Linux terminal on a fake filesystem (pwd, ls -l, cd, cat, mkdir, touch, chmod, chown, ps, kill, grep) + Docker command simulator (run, ps, images, stop, rm, logs) on fake state
 - [ ] js/lab.js: Dockerfile Lab: choose base image, instruction order, multi-stage, non-root user, .dockerignore, cache mounts → estimated image size, rebuild time, security score, warnings, generated Dockerfile
 - [ ] README, live URL checked
